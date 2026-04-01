@@ -1,4 +1,4 @@
-# Web-Accessibility-Analysis
+# Large-Scale Web Accessibility Analysis
 Study of how websites implement accessibility features, evaluating the prioritization of accessibility across the internet.
 
 ## Overview
