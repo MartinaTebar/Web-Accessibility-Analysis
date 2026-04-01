@@ -1,10 +1,19 @@
 # Web-Accessibility-Analysis
 Study of how websites implement accessibility features, evaluating the prioritization of accessibility across the internet.
 
+## Overview
 
+This project processes the **Common Crawl Dataset** to analyze how accessibility features are implemented on websites. The aim is to evaluate the prioritization of accessibility practices across the internet.
 
-In this project we processs the Common Crawl Dataset to study how websites implement accessibility features and we evaluate the prioritization of accessibility across the Internet.
+## Main tools and frameworks
 
-We implement the distributed processing with **Apache Spark**; performed the data exploration in **Zeppelin notebooks**; containerization with **Docker** and finally all the data transformation is performed in **Scala**.
+- **Apache Spark** — Distributed data processing
+- **Zeppelin Notebooks** — Data exploration and visualization
+- **Docker** — Containerization for consistent environments
+- **Scala** — Main programming language
 
-For more details please refer to the report **Report_WebAcessibilityAnalysis**
+## Structure
+
+- Data extraction and preprocessing with Spark
+- Analysis and visualization in Zeppelin notebooks
+- Containerized environments for reproducibility
